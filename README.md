@@ -1,5 +1,12 @@
 # raisegoodkids
-An application that helps kids manage their daily and weekly at home responsibilities, set goals, earn additional money with gigs and understand the value of hard work and being part of a community!!!
+Product & Architecture Overview
+
+Raise Good Kids is a full-stack mobile application designed to help families build financial literacy and accountability through daily responsibilities, savings goals, and paid household gigs.
+
+https://www.linkedin.com/posts/valsavransky_at-back-to-school-night-this-year-my-daughter-activity-7519124307013238784-0kos
+
+• Stack: React Native (Expo / TypeScript) frontend (src/, App.tsx) paired with a Node/Express backend (server/) and PostgreSQL database.
+• AI-First Development Workflow: Built and iterated end-to-end using structured agentic workflows (.claude/, CLAUDE.md, AGENTS.md) alongside automated data-driven product analytics to track beta engagement and feature adoption.
 
 ## Running the app (no local Node install needed)
 
